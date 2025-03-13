@@ -1,4 +1,10 @@
 {
+  "entry_groups": [
+    {
+      "name": "group_a",
+      "vertices": ["a", "b"]
+    }
+  ],
   "entry_vertices": [
     {
       "kind": {
